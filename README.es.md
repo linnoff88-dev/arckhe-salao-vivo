@@ -1,6 +1,6 @@
 # Salão Vivo
 
-[![Salão Vivo](guia/assets/banner-es.jpg)](https://inematds.github.io/salao-vivo/guia/es/)
+[![Salão Vivo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Un kit gratuito para restaurantes que ya tienen una cámara en el salón. Monito
 
 ## 📖 Guía de uso
 
-**https://inematds.github.io/salao-vivo/guia/es/** · Salón simulado en el navegador — https://inematds.github.io/salao-vivo/app/
+**https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/es/** · Salón simulado en el navegador — https://linnoff88-dev.github.io/arckhe-salao-vivo/app/
 
 Para empezar con tu asistente de IA, pega este mensaje en Claude Code o Codex.
 
 ```
-Lee el repositorio https://github.com/inematds/salao-vivo (el README y el PLAYBOOK.md). Explícame en palabras sencillas qué hace y qué no hace. No instales ni cambies nada hasta que te dé permiso.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-salao-vivo (el README y el PLAYBOOK.md). Explícame en palabras sencillas qué hace y qué no hace. No instales ni cambies nada hasta que te dé permiso.
 ```
 
 ---
@@ -25,7 +25,7 @@ Lee el repositorio https://github.com/inematds/salao-vivo (el README y el PLAYBO
 Necesitas Node.js 20.11 o una versión posterior y `ffmpeg` en el PATH. No requiere dependencias de npm. Se probó en Linux con Node 24.
 
 ```bash
-git clone https://github.com/inematds/salao-vivo && cd salao-vivo
+git clone https://github.com/linnoff88-dev/arckhe-salao-vivo && cd salao-vivo
 npm test
 ```
 
@@ -43,7 +43,7 @@ npm test
 
 ### Cómo usarlo
 
-1. Abre la [demo](https://inematds.github.io/salao-vivo/app/), toca **Meu vídeo** (**Mi video**) para cargar una grabación de tu cámara, marca las mesas y descarga `mesas.json`.
+1. Abre la [demo](https://linnoff88-dev.github.io/arckhe-salao-vivo/app/), toca **Meu vídeo** (**Mi video**) para cargar una grabación de tu cámara, marca las mesas y descarga `mesas.json`.
 2. Guarda una foto del salón vacío, tomada desde el mismo ángulo, como `vazio.jpg`.
 3. Haz una prueba con una grabación.
 
@@ -98,4 +98,4 @@ El programa registra únicamente las horas de inicio, fin y atención de cada me
 
 ## Licencia
 
-MIT. [PLAYBOOK.md](PLAYBOOK.md) · [INEMA.CLUB](https://inema.club)
+MIT. [PLAYBOOK.md](PLAYBOOK.md) · [ARCKHÉ AI](https://arckhe)

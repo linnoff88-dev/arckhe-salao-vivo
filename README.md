@@ -1,6 +1,6 @@
 # Salão Vivo
 
-[![Salão Vivo](guia/assets/banner.jpg)](https://inematds.github.io/salao-vivo/guia/)
+[![Salão Vivo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Um kit grátis para restaurante que já tem câmera no salão. Ele olha cada mes
 
 ## 📖 Guia de uso
 
-**https://inematds.github.io/salao-vivo/guia/** · Salão simulado no navegador: https://inematds.github.io/salao-vivo/app/
+**https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/** · Salão simulado no navegador: https://linnoff88-dev.github.io/arckhe-salao-vivo/app/
 
 Para começar pela sua IA, cole no Claude Code ou no Codex:
 
 ```
-Leia o repositório https://github.com/inematds/salao-vivo (o README e o PLAYBOOK.md). Me explique em linguagem simples o que ele faz e o que não faz. Não instale nem mude nada antes do meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-salao-vivo (o README e o PLAYBOOK.md). Me explique em linguagem simples o que ele faz e o que não faz. Não instale nem mude nada antes do meu sim.
 ```
 
 ---
@@ -25,7 +25,7 @@ Leia o repositório https://github.com/inematds/salao-vivo (o README e o PLAYBOO
 Precisa de Node.js 20.11 ou mais novo e `ffmpeg` no PATH. Sem dependências do npm. Testado em Linux com Node 24.
 
 ```bash
-git clone https://github.com/inematds/salao-vivo && cd salao-vivo
+git clone https://github.com/linnoff88-dev/arckhe-salao-vivo && cd salao-vivo
 npm test
 ```
 
@@ -43,7 +43,7 @@ npm test
 
 ### Usar
 
-1. Abra o [demo](https://inematds.github.io/salao-vivo/app/), toque em **Meu vídeo** (uma gravação da sua câmera), marque as mesas e baixe o `mesas.json`.
+1. Abra o [demo](https://linnoff88-dev.github.io/arckhe-salao-vivo/app/), toque em **Meu vídeo** (uma gravação da sua câmera), marque as mesas e baixe o `mesas.json`.
 2. Guarde uma foto do salão vazio, do mesmo ângulo: `vazio.jpg`.
 3. Teste numa gravação:
 
@@ -98,4 +98,4 @@ Sem reconhecimento facial, sem gravação de imagem: só hora de início, fim e 
 
 ## Licença
 
-MIT. [PLAYBOOK.md](PLAYBOOK.md) · [INEMA.CLUB](https://inema.club)
+MIT. [PLAYBOOK.md](PLAYBOOK.md) · [ARCKHÉ AI](https://arckhe)

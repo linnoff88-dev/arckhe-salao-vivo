@@ -1,6 +1,6 @@
 # Salão Vivo
 
-[![Salão Vivo](guia/assets/banner-en.jpg)](https://inematds.github.io/salao-vivo/guia/en/)
+[![Salão Vivo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ A free kit for restaurants that already have a camera in the dining room. It mon
 
 ## 📖 User guide
 
-**https://inematds.github.io/salao-vivo/guia/en/** · [Simulated dining room in your browser](https://inematds.github.io/salao-vivo/app/)
+**https://linnoff88-dev.github.io/arckhe-salao-vivo/guia/en/** · [Simulated dining room in your browser](https://linnoff88-dev.github.io/arckhe-salao-vivo/app/)
 
 To get started with your AI assistant, paste this into Claude Code or Codex.
 
 ```text
-Read the repository at https://github.com/inematds/salao-vivo (the README and PLAYBOOK.md). Explain in plain language what it does and what it doesn't do. Wait for my approval before installing or changing anything.
+Read the repository at https://github.com/linnoff88-dev/arckhe-salao-vivo (the README and PLAYBOOK.md). Explain in plain language what it does and what it doesn't do. Wait for my approval before installing or changing anything.
 ```
 
 ---
@@ -25,7 +25,7 @@ Read the repository at https://github.com/inematds/salao-vivo (the README and PL
 Requires Node.js 20.11 or later and `ffmpeg` on your PATH. No npm dependencies. Tested on Linux with Node 24.
 
 ```bash
-git clone https://github.com/inematds/salao-vivo && cd salao-vivo
+git clone https://github.com/linnoff88-dev/arckhe-salao-vivo && cd salao-vivo
 npm test
 ```
 
@@ -43,7 +43,7 @@ npm test
 
 ### How to use it
 
-1. Open the [demo](https://inematds.github.io/salao-vivo/app/), tap **Meu vídeo** (“My video”) to select a recording from your camera, mark the tables, and download `mesas.json`.
+1. Open the [demo](https://linnoff88-dev.github.io/arckhe-salao-vivo/app/), tap **Meu vídeo** (“My video”) to select a recording from your camera, mark the tables, and download `mesas.json`.
 2. Save a photo of the empty dining room from the same camera angle as `vazio.jpg`.
 3. Test with a recording.
 
@@ -98,4 +98,4 @@ The kit collects only the start, end, and service times for each table. It does 
 
 ## License
 
-MIT. [PLAYBOOK.md](PLAYBOOK.md) · [INEMA.CLUB](https://inema.club)
+MIT. [PLAYBOOK.md](PLAYBOOK.md) · [ARCKHÉ AI](https://arckhe)

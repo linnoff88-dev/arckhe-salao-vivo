@@ -4,14 +4,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Salão Vivo · demonstração</title>
 <style>
-body{margin:0;background:#0c0c10;color:#f4f4f5;font:16px/1.5 system-ui,sans-serif;padding:16px;max-width:980px;margin-inline:auto}
-h1{font-size:22px;margin:8px 0}h2{font-size:16px;color:#a1a1aa;margin:20px 0 8px}a{color:#FACC15}
+body{margin:0;background:#0a0a14;color:#f4f4f5;font:16px/1.5 system-ui,sans-serif;padding:16px;max-width:980px;margin-inline:auto}
+h1{font-size:22px;margin:8px 0}h2{font-size:16px;color:#a1a1aa;margin:20px 0 8px}a{color:#6C67BD}
 canvas{width:100%;border-radius:10px;background:#222;touch-action:manipulation;display:block}
 button,label.b,input[type=number]{background:#24242d;color:#fff;border:1px solid #3f3f46;border-radius:8px;padding:9px 13px;font:inherit;cursor:pointer}
-button.on{background:#FACC15;color:#0c0c10}
+button.on{background:#6C67BD;color:#0a0a14}
 .l{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.a{background:#FACC15;color:#0c0c10;border-radius:8px;padding:9px 12px;margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
-.a button{background:#0c0c10}
+.a{background:#6C67BD;color:#0a0a14;border-radius:8px;padding:9px 12px;margin:6px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.a button{background:#0a0a14}
 pre{background:#17171d;padding:12px;border-radius:10px;overflow:auto;font-size:13px;white-space:pre-wrap}
 </style>
 <p><a href="../guia/">← Guia do projeto</a></p>
@@ -99,7 +99,7 @@ function desenharZonas() {
   g.font = 'bold 14px system-ui';
   for (const m of mesas) {
     const e = estados.find((x) => x.id === m.id);
-    const cor = { livre: '#22c55e', ocupada: '#ef4444', limpar: '#FACC15' }[e?.estado ?? 'livre'];
+    const cor = { livre: '#22c55e', ocupada: '#ef4444', limpar: '#6C67BD' }[e?.estado ?? 'livre'];
     g.strokeStyle = cor;
     g.lineWidth = 3;
     g.beginPath();
@@ -110,11 +110,11 @@ function desenharZonas() {
     const [x, y] = m.pontos[0];
     g.fillStyle = cor;
     g.fillRect(x * 640, y * 360 - 18, g.measureText(txt).width + 8, 18);
-    g.fillStyle = '#0c0c10';
+    g.fillStyle = '#0a0a14';
     g.fillText(txt, x * 640 + 4, y * 360 - 4);
   }
   if (marcando) {
-    g.fillStyle = '#FACC15';
+    g.fillStyle = '#6C67BD';
     for (const [x, y] of marcando) g.fillRect(x * 640 - 4, y * 360 - 4, 8, 8);
   }
 }
